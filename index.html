@@ -28,12 +28,12 @@
 
   <!-- Sofia Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sofia&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sofia&display=swap" rel="stylesheet">
 
   <!-- Main Custom Stylesheet with Cache-Buster -->
   <link rel="stylesheet" href="assets/css/style.css?v=13.0">
-  
+
   <!-- Critical Inlined Styles for Instant Rendering -->
   <style id="pricelist-critical-styles">
     /* CRITICAL STYLES FOR NAIL BUFFET & SERVICES */
@@ -42,12 +42,14 @@
       background: linear-gradient(180deg, #FFFFFF 0%, #FFF5F7 50%, #FFFFFF 100%);
       position: relative;
     }
+
     .services-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 26px;
       margin-top: 20px;
     }
+
     .service-card {
       background: #FFFFFF;
       border: 1.5px solid rgba(199, 125, 145, 0.25);
@@ -60,11 +62,13 @@
       align-items: center;
       text-align: center;
     }
+
     .service-card:hover {
       transform: translateY(-8px);
       box-shadow: 0 18px 40px rgba(199, 125, 145, 0.22);
       border-color: #C77D91;
     }
+
     .service-icon-box {
       width: 66px;
       height: 66px;
@@ -79,6 +83,7 @@
       border: 1px solid rgba(199, 125, 145, 0.3);
       box-shadow: 0 4px 12px rgba(199, 125, 145, 0.15);
     }
+
     .service-card-title {
       font-family: 'Playfair Display', serif;
       font-size: 1.35rem;
@@ -86,6 +91,7 @@
       color: #3A232A;
       margin-bottom: 10px;
     }
+
     .service-card-desc {
       font-size: 0.9rem;
       color: #7A6268;
@@ -93,6 +99,7 @@
       margin-bottom: 16px;
       flex-grow: 1;
     }
+
     .service-card-badge {
       display: inline-flex;
       align-items: center;
@@ -105,13 +112,15 @@
       border-radius: 20px;
       border: 1px dashed rgba(199, 125, 145, 0.45);
     }
+
     .pricelist-section {
       padding: 90px 0 95px;
       background: radial-gradient(circle at 50% 20%, rgba(255, 235, 242, 0.7) 0%, rgba(253, 242, 245, 0.4) 60%, transparent 100%),
-                  linear-gradient(180deg, #FFFFFF 0%, #FFF6F8 50%, #FFFFFF 100%);
+        linear-gradient(180deg, #FFFFFF 0%, #FFF6F8 50%, #FFFFFF 100%);
       position: relative;
       overflow: hidden;
     }
+
     .buffet-range-banner {
       background: linear-gradient(145deg, #FFFFFF 0%, #FFF5F7 45%, #FDF0F3 100%);
       border: 1.5px solid rgba(199, 125, 145, 0.35);
@@ -122,6 +131,7 @@
       max-width: 820px;
       box-shadow: 0 16px 40px rgba(199, 125, 145, 0.16);
     }
+
     .buffet-range-tag {
       display: inline-flex;
       align-items: center;
@@ -136,6 +146,7 @@
       text-transform: uppercase;
       margin-bottom: 12px;
     }
+
     .buffet-range-amount {
       font-family: 'Playfair Display', serif;
       font-size: clamp(2rem, 5vw, 2.7rem);
@@ -143,6 +154,7 @@
       color: #8F4C5E;
       margin-bottom: 8px;
     }
+
     .buffet-range-desc {
       font-size: 0.95rem;
       color: #65434B;
@@ -150,6 +162,7 @@
       max-width: 680px;
       margin: 0 auto 16px;
     }
+
     .buffet-quotes-box {
       display: inline-flex;
       flex-wrap: wrap;
@@ -173,6 +186,7 @@
         gap: 28px;
         margin-bottom: 40px;
       }
+
       .buffet-cat-card {
         background: #FFFFFF;
         border: 1.5px solid rgba(199, 125, 145, 0.28);
@@ -183,11 +197,13 @@
         display: flex;
         flex-direction: column;
       }
+
       .buffet-cat-card:hover {
         transform: translateY(-5px);
         box-shadow: 0 18px 44px rgba(199, 125, 145, 0.2);
         border-color: #C77D91;
       }
+
       .buffet-cat-header {
         display: flex;
         align-items: center;
@@ -196,11 +212,13 @@
         padding-bottom: 14px;
         border-bottom: 1.5px dashed rgba(199, 125, 145, 0.3);
       }
+
       .buffet-cat-title-group {
         display: flex;
         align-items: center;
         gap: 12px;
       }
+
       .buffet-cat-letter {
         width: 32px;
         height: 32px;
@@ -213,6 +231,7 @@
         align-items: center;
         justify-content: center;
       }
+
       .buffet-cat-title {
         font-family: 'Playfair Display', serif;
         font-size: 1.35rem;
@@ -220,11 +239,13 @@
         color: #3A232A;
         margin: 0;
       }
+
       .buffet-items-table {
         display: flex;
         flex-direction: column;
         gap: 9px;
       }
+
       .buffet-item-row {
         display: flex;
         align-items: center;
@@ -234,21 +255,25 @@
         transition: all 0.22s ease;
         cursor: pointer;
       }
+
       .buffet-item-row:hover {
         background: #FFF0F3;
         transform: translateX(4px);
       }
+
       .buffet-item-name {
         font-size: 0.96rem;
         font-weight: 500;
         color: #3A232A;
       }
+
       .buffet-item-line {
         flex-grow: 1;
         border-bottom: 1.5px dotted rgba(199, 125, 145, 0.45);
         margin: 0 12px;
         min-width: 15px;
       }
+
       .buffet-item-price {
         font-size: 0.95rem;
         font-weight: 600;
@@ -271,6 +296,7 @@
         margin-bottom: 30px !important;
         box-sizing: border-box !important;
       }
+
       .buffet-cat-card {
         width: 100% !important;
         max-width: 100% !important;
@@ -283,6 +309,7 @@
         margin: 0 !important;
         overflow: hidden !important;
       }
+
       .buffet-cat-header {
         display: flex !important;
         align-items: center !important;
@@ -292,6 +319,7 @@
         padding-bottom: 12px !important;
         border-bottom: 1px dashed rgba(199, 125, 145, 0.3) !important;
       }
+
       .buffet-cat-title-group {
         display: flex !important;
         align-items: center !important;
@@ -299,6 +327,7 @@
         flex: 1 1 auto !important;
         min-width: 0 !important;
       }
+
       .buffet-cat-letter {
         width: 28px !important;
         height: 28px !important;
@@ -314,6 +343,7 @@
         box-shadow: 0 2px 6px rgba(199, 125, 145, 0.25) !important;
         flex-shrink: 0 !important;
       }
+
       .buffet-cat-title {
         font-family: 'Playfair Display', serif !important;
         font-size: 1.15rem !important;
@@ -323,18 +353,22 @@
         letter-spacing: 0.5px !important;
         white-space: nowrap !important;
       }
+
       .buffet-cat-icon {
         font-size: 1.15rem !important;
         color: #C77D91 !important;
         flex-shrink: 0 !important;
       }
+
       .buffet-items-table {
         display: flex !important;
         flex-direction: column !important;
-        gap: 18px !important; /* Jarak antar-item 18-22px */
+        gap: 18px !important;
+        /* Jarak antar-item 18-22px */
         width: 100% !important;
         box-sizing: border-box !important;
       }
+
       .buffet-item-row {
         display: flex !important;
         align-items: center !important;
@@ -349,6 +383,7 @@
         transform: none !important;
         cursor: pointer;
       }
+
       .buffet-item-row:hover,
       .buffet-item-row:active {
         background: transparent !important;
@@ -356,9 +391,11 @@
         border: none !important;
         box-shadow: none !important;
       }
+
       .buffet-item-name {
         font-family: 'Poppins', sans-serif !important;
-        font-size: 13.5px !important; /* Font 13-14px */
+        font-size: 13.5px !important;
+        /* Font 13-14px */
         font-weight: 500 !important;
         color: #3A232A !important;
         text-align: left !important;
@@ -368,12 +405,16 @@
         white-space: normal !important;
         word-break: normal !important;
       }
+
       .buffet-item-line {
-        display: none !important; /* Sembunyikan garis pemisah titik-titik pada mobile */
+        display: none !important;
+        /* Sembunyikan garis pemisah titik-titik pada mobile */
       }
+
       .buffet-item-price {
         font-family: 'Poppins', sans-serif !important;
-        font-size: 12.5px !important; /* Font 12-13px */
+        font-size: 12.5px !important;
+        /* Font 12-13px */
         font-weight: 600 !important;
         color: #8F4C5E !important;
         background: #FFF0F3 !important;
@@ -458,8 +499,8 @@
           <!-- Foto Owner Berbentuk Lingkaran / Rounded Shape -->
           <div class="owner-avatar-box">
             <div class="owner-avatar-ring">
-              <img src="assets/images/owner.jpg?v=4.0" alt="Cynthia Aulia Rahmi - Owner & Nail Artist of Aulia's Blossom Nails"
-                class="owner-avatar-img">
+              <img src="assets/images/owner.jpg?v=4.0"
+                alt="Cynthia Aulia Rahmi - Owner & Nail Artist of Aulia's Blossom Nails" class="owner-avatar-img">
             </div>
             <div class="owner-badge-mini" title="Certified Nail Artist">
               <i class="bi bi-patch-check-fill"></i>
@@ -475,7 +516,9 @@
               Cynthia Aulia Rahmi <span class="artist-title">~ Owner & Nail Artist</span>
             </h2>
             <p class="owner-bio">
-              "Beauty begins at your fingertips. 💅🏻✨ Selamat datang di Aulia's Blossom Nails! Kami hadir di Denpasar, Bali untuk mewujudkan kuku impian yang cantik, rapi, dan sesuai dengan kepribadian unik Anda. Setiap set kuku dikerjakan dengan penuh ketelitian, higienitas tinggi, dan sentuhan seni yang personal."
+              "Beauty begins at your fingertips. 💅🏻✨ Selamat datang di Aulia's Blossom Nails! Kami hadir di Denpasar,
+              Bali untuk mewujudkan kuku impian yang cantik, rapi, dan sesuai dengan kepribadian unik Anda. Setiap set
+              kuku dikerjakan dengan penuh ketelitian, higienitas tinggi, dan sentuhan seni yang personal."
             </p>
             <div class="owner-stats">
               <span class="stat-pill"><i class="bi bi-person-badge"></i> Cynthia Aulia Rahmi</span>
@@ -555,7 +598,8 @@
             </p>
 
             <p class="hero-description">
-              Choose your base, mix your colors & add your favorite designs ✨ Mulai dari manicure, pedicure, gel art, chrome, hingga kuku custom press-on siap melengkapi hari indahmu.
+              Choose your base, mix your colors & add your favorite designs ✨ Mulai dari manicure, pedicure, gel art,
+              chrome, hingga kuku custom press-on siap melengkapi hari indahmu.
             </p>
 
             <!-- CTA Buttons -->
@@ -588,10 +632,8 @@
             <div class="hero-organic-frame" id="heroOrganicFrame">
               <div class="hero-organic-img-wrap" id="heroOrganicWrap">
                 <img src="assets/images/gallery/gallery_1.jpg"
-                  alt="Aesthetic Nail Art Creations by AULIA'S BLOSSOM NAILS"
-                  id="heroNailsImg"
-                  title="Klik untuk melihat foto dalam ukuran penuh"
-                  loading="eager">
+                  alt="Aesthetic Nail Art Creations by AULIA'S BLOSSOM NAILS" id="heroNailsImg"
+                  title="Klik untuk melihat foto dalam ukuran penuh" loading="eager">
               </div>
             </div>
 
@@ -615,7 +657,8 @@
         <span class="section-tag"><i class="bi bi-flower2"></i> Professional Care & Artistry</span>
         <h2 class="section-title">Our <span class="script-accent">Services</span></h2>
         <p class="section-desc">
-          Ragam pilihan layanan perawatan kuku dan kreasi seni dari AULIA'S BLOSSOM NAILS, dirancang khusus dengan bahan berkualitas dan perhatian penuh pada detail.
+          Ragam pilihan layanan perawatan kuku dan kreasi seni dari AULIA'S BLOSSOM NAILS, dirancang khusus dengan bahan
+          berkualitas dan perhatian penuh pada detail.
         </p>
       </div>
 
@@ -629,7 +672,8 @@
           </div>
           <h3 class="service-card-title">Manicure</h3>
           <p class="service-card-desc">
-            Pembersihan kutikula higienis, pembentukan kuku rapi, perataan permukaan kuku, dan perawatan tangan agar kuku sehat dan berkilau alami.
+            Pembersihan kutikula higienis, pembentukan kuku rapi, perataan permukaan kuku, dan perawatan tangan agar
+            kuku sehat dan berkilau alami.
           </p>
           <span class="service-card-badge"><i class="bi bi-check-circle-fill"></i> Hand Care Essential</span>
         </div>
@@ -641,7 +685,8 @@
           </div>
           <h3 class="service-card-title">Pedicure</h3>
           <p class="service-card-desc">
-            Perawatan menyeluruh kuku kaki untuk membersihkan kutikula, merapikan kuku, dan memberikan sensasi segar serta nyaman sepanjang hari.
+            Perawatan menyeluruh kuku kaki untuk membersihkan kutikula, merapikan kuku, dan memberikan sensasi segar
+            serta nyaman sepanjang hari.
           </p>
           <span class="service-card-badge"><i class="bi bi-check-circle-fill"></i> Fresh Feet Care</span>
         </div>
@@ -653,7 +698,8 @@
           </div>
           <h3 class="service-card-title">Nail Art</h3>
           <p class="service-card-desc">
-            Desain kuku estetis mulai dari cat eye, chrome, pearl, marble, French tip, aura nails, glitter, hingga lukisan tangan artistik.
+            Desain kuku estetis mulai dari cat eye, chrome, pearl, marble, French tip, aura nails, glitter, hingga
+            lukisan tangan artistik.
           </p>
           <span class="service-card-badge"><i class="bi bi-check-circle-fill"></i> Infinite Creativity</span>
         </div>
@@ -665,7 +711,8 @@
           </div>
           <h3 class="service-card-title">Nail Extension</h3>
           <p class="service-card-desc">
-            Pemanjangan kuku dengan hasil yang kokoh, ramping, dan natural. Tersedia dalam pilihan panjang: Short, Medium, Long, hingga Extra Long.
+            Pemanjangan kuku dengan hasil yang kokoh, ramping, dan natural. Tersedia dalam pilihan panjang: Short,
+            Medium, Long, hingga Extra Long.
           </p>
           <span class="service-card-badge"><i class="bi bi-check-circle-fill"></i> Short to Extra Long</span>
         </div>
@@ -677,7 +724,8 @@
           </div>
           <h3 class="service-card-title">Press-On Nails</h3>
           <p class="service-card-desc">
-            Kuku palsu handmade custom yang reusable dan praktis. Setiap pembelian sudah include lem cair, glue tabs, cuticle pusher, & nail file.
+            Kuku palsu handmade custom yang reusable dan praktis. Setiap pembelian sudah include lem cair, glue tabs,
+            cuticle pusher, & nail file.
           </p>
           <span class="service-card-badge"><i class="bi bi-check-circle-fill"></i> Full Kit Included</span>
         </div>
@@ -689,7 +737,8 @@
           </div>
           <h3 class="service-card-title">Custom Design</h3>
           <p class="service-card-desc">
-            Wujudkan desain kuku impian Anda untuk pesta, pernikahan, graduation, atau tema favorit. Sampaikan referensi Anda dan kami rancang khusus!
+            Wujudkan desain kuku impian Anda untuk pesta, pernikahan, graduation, atau tema favorit. Sampaikan referensi
+            Anda dan kami rancang khusus!
           </p>
           <span class="service-card-badge"><i class="bi bi-check-circle-fill"></i> Personalized Style</span>
         </div>
@@ -703,7 +752,9 @@
           <p class="service-card-desc">
             Layanan pengerjaan kuku langsung di lokasi Anda untuk kenyamanan ekstra tanpa perlu repot keluar rumah.
           </p>
-          <span class="service-card-badge" style="background:#FFF3E0; color:#B76E00; border-color: rgba(183, 110, 0, 0.4);"><i class="bi bi-geo-alt-fill"></i> Available for selected / reachable areas</span>
+          <span class="service-card-badge"
+            style="background:#FFF3E0; color:#B76E00; border-color: rgba(183, 110, 0, 0.4);"><i
+              class="bi bi-geo-alt-fill"></i> Available for selected / reachable areas</span>
         </div>
 
       </div>
@@ -722,14 +773,16 @@
         <span class="section-tag"><i class="bi bi-stars"></i> Official Portfolio</span>
         <h2 class="section-title">Our Nail Art <span class="script-accent">Gallery</span></h2>
         <p class="section-desc">
-          Koleksi hasil karya nail art asli dari AULIA'S BLOSSOM NAILS. Setiap desain dibuat dengan penuh ketelitian, cinta, dan sentuhan estetika feminin.
+          Koleksi hasil karya nail art asli dari AULIA'S BLOSSOM NAILS. Setiap desain dibuat dengan penuh ketelitian,
+          cinta, dan sentuhan estetika feminin.
         </p>
       </div>
 
       <!-- Filter Buttons -->
       <div class="gallery-filters reveal-fade-up delay-1">
         <button class="filter-btn active" data-filter="all"><i class="bi bi-grid-fill"></i> All Designs</button>
-        <button class="filter-btn" data-filter="presson"><i class="bi bi-box2-heart-fill"></i> Kuku Jadi (Press-On)</button>
+        <button class="filter-btn" data-filter="presson"><i class="bi bi-box2-heart-fill"></i> Kuku Jadi
+          (Press-On)</button>
         <button class="filter-btn" data-filter="cute"><i class="bi bi-heart-fill"></i> Ribbon & Cute</button>
         <button class="filter-btn" data-filter="french"><i class="bi bi-gem"></i> French & Elegant</button>
         <button class="filter-btn" data-filter="3d"><i class="bi bi-magic"></i> 3D Charms & Gems</button>
@@ -740,120 +793,150 @@
       <div class="gallery-grid reveal-fade-up delay-2">
 
         <!-- Card 1 -->
-        <div class="gallery-card" data-category="3d" data-design-title="Blossom 3D Floral & Chrome" data-design-desc="Base soft pink dengan 3D sculpted flower blossoms, aksen mutiara, dan garis liquid chrome perak yang mewah.">
-          <img src="assets/images/gallery/gallery_1.jpg" alt="Blossom 3D Floral & Chrome Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="3d" data-design-title="Blossom 3D Floral & Chrome"
+          data-design-desc="Base soft pink dengan 3D sculpted flower blossoms, aksen mutiara, dan garis liquid chrome perak yang mewah.">
+          <img src="assets/images/gallery/gallery_1.jpg"
+            alt="Blossom 3D Floral & Chrome Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 2 -->
-        <div class="gallery-card" data-category="3d" data-design-title="Gothic Cat-Eye & Silver Cross" data-design-desc="Nuansa mystic cat-eye abu-abu dengan 3D gothic cross charm dan batu permata merah berkilau.">
-          <img src="assets/images/gallery/gallery_2.jpg" alt="Gothic Cat-Eye & Silver Cross Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="3d" data-design-title="Gothic Cat-Eye & Silver Cross"
+          data-design-desc="Nuansa mystic cat-eye abu-abu dengan 3D gothic cross charm dan batu permata merah berkilau.">
+          <img src="assets/images/gallery/gallery_2.jpg"
+            alt="Gothic Cat-Eye & Silver Cross Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 3 -->
-        <div class="gallery-card" data-category="velvet" data-design-title="Autumn Sunset Cat-Eye" data-design-desc="Perpaduan warna terracotta hangat dengan efek magnetic cat-eye berkilau yang elegan dan memikat.">
-          <img src="assets/images/gallery/gallery_3.jpg" alt="Autumn Sunset Cat-Eye Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="velvet" data-design-title="Autumn Sunset Cat-Eye"
+          data-design-desc="Perpaduan warna terracotta hangat dengan efek magnetic cat-eye berkilau yang elegan dan memikat.">
+          <img src="assets/images/gallery/gallery_3.jpg" alt="Autumn Sunset Cat-Eye Nail Art by Aulia's Blossom Nails"
+            loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 4 -->
-        <div class="gallery-card" data-category="velvet" data-design-title="Deep Ruby Velvet Cat-Eye" data-design-desc="Warna merah ruby mewah berpadu efek velvet cat-eye dengan kilau cahaya magnetis yang memukau.">
-          <img src="assets/images/gallery/gallery_4.jpg" alt="Deep Ruby Velvet Cat-Eye Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="velvet" data-design-title="Deep Ruby Velvet Cat-Eye"
+          data-design-desc="Warna merah ruby mewah berpadu efek velvet cat-eye dengan kilau cahaya magnetis yang memukau.">
+          <img src="assets/images/gallery/gallery_4.jpg"
+            alt="Deep Ruby Velvet Cat-Eye Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 5 -->
-        <div class="gallery-card" data-category="cute" data-design-title="Sheer Blush & Ribbon Bows" data-design-desc="Base syrup jelly pink yang natural dengan aksen lukis pita hitam manis yang feminin dan aesthetic.">
-          <img src="assets/images/gallery/gallery_5.jpg" alt="Sheer Blush & Ribbon Bows Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="cute" data-design-title="Sheer Blush & Ribbon Bows"
+          data-design-desc="Base syrup jelly pink yang natural dengan aksen lukis pita hitam manis yang feminin dan aesthetic.">
+          <img src="assets/images/gallery/gallery_5.jpg"
+            alt="Sheer Blush & Ribbon Bows Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 6 -->
-        <div class="gallery-card" data-category="cute" data-design-title="Peach Polka & Starfish Fantasy" data-design-desc="Kombinasi motif polkadot peach ceria, glitter gradasi berkilau, dan aksen charm bintang laut.">
-          <img src="assets/images/gallery/gallery_6.jpg" alt="Peach Polka & Starfish Fantasy Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="cute" data-design-title="Peach Polka & Starfish Fantasy"
+          data-design-desc="Kombinasi motif polkadot peach ceria, glitter gradasi berkilau, dan aksen charm bintang laut.">
+          <img src="assets/images/gallery/gallery_6.jpg"
+            alt="Peach Polka & Starfish Fantasy Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 7 -->
-        <div class="gallery-card" data-category="cute" data-design-title="Playful Starry Pastel Mix" data-design-desc="Desain mix-and-match pastel ceria dengan lukisan bintang putih dan aksen titik-titik manis.">
-          <img src="assets/images/gallery/gallery_7.jpg" alt="Playful Starry Pastel Mix Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="cute" data-design-title="Playful Starry Pastel Mix"
+          data-design-desc="Desain mix-and-match pastel ceria dengan lukisan bintang putih dan aksen titik-titik manis.">
+          <img src="assets/images/gallery/gallery_7.jpg"
+            alt="Playful Starry Pastel Mix Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 8 -->
-        <div class="gallery-card" data-category="3d" data-design-title="Sakura 3D Bloom & Cat-Eye" data-design-desc="Pesona bunga sakura 3D timbul dengan sentuhan cat-eye shimmer pink yang manis dan anggun.">
-          <img src="assets/images/gallery/gallery_8.jpg" alt="Sakura 3D Bloom & Cat-Eye Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="3d" data-design-title="Sakura 3D Bloom & Cat-Eye"
+          data-design-desc="Pesona bunga sakura 3D timbul dengan sentuhan cat-eye shimmer pink yang manis dan anggun.">
+          <img src="assets/images/gallery/gallery_8.jpg"
+            alt="Sakura 3D Bloom & Cat-Eye Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 9 -->
-        <div class="gallery-card" data-category="3d" data-design-title="Midnight Aura & Chrome Stars" data-design-desc="Gradasi aura hitam dan merah gelap berpadu liquid chrome perak, motif bintang, dan garis berani.">
-          <img src="assets/images/gallery/gallery_9.jpg" alt="Midnight Aura & Chrome Stars Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="3d" data-design-title="Midnight Aura & Chrome Stars"
+          data-design-desc="Gradasi aura hitam dan merah gelap berpadu liquid chrome perak, motif bintang, dan garis berani.">
+          <img src="assets/images/gallery/gallery_9.jpg"
+            alt="Midnight Aura & Chrome Stars Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 10 -->
-        <div class="gallery-card" data-category="french" data-design-title="Pastel Rainbow French & Pearls" data-design-desc="French tip warna-warni pastel yang lembut dengan taburan micro pearl beads di ujung senyum kuku.">
-          <img src="assets/images/gallery/gallery_10.jpg" alt="Pastel Rainbow French & Pearls Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="french" data-design-title="Pastel Rainbow French & Pearls"
+          data-design-desc="French tip warna-warni pastel yang lembut dengan taburan micro pearl beads di ujung senyum kuku.">
+          <img src="assets/images/gallery/gallery_10.jpg"
+            alt="Pastel Rainbow French & Pearls Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 11 -->
-        <div class="gallery-card" data-category="french" data-design-title="Silver Velvet & Wild Leopard" data-design-desc="Paduan modern antara kilau cat-eye perak lembut dan motif leopard artistik yang fashionable.">
-          <img src="assets/images/gallery/gallery_11.jpg" alt="Silver Velvet & Wild Leopard Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="french" data-design-title="Silver Velvet & Wild Leopard"
+          data-design-desc="Paduan modern antara kilau cat-eye perak lembut dan motif leopard artistik yang fashionable.">
+          <img src="assets/images/gallery/gallery_11.jpg"
+            alt="Silver Velvet & Wild Leopard Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 12 -->
-        <div class="gallery-card" data-category="velvet" data-design-title="Ruby Glam & Heart Animalier" data-design-desc="Warna merah ruby berkilau dipadukan dengan motif animalier berbentuk hati yang cute dan berkelas.">
-          <img src="assets/images/gallery/gallery_12.jpg" alt="Ruby Glam & Heart Animalier Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="velvet" data-design-title="Ruby Glam & Heart Animalier"
+          data-design-desc="Warna merah ruby berkilau dipadukan dengan motif animalier berbentuk hati yang cute dan berkelas.">
+          <img src="assets/images/gallery/gallery_12.jpg"
+            alt="Ruby Glam & Heart Animalier Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 13 -->
-        <div class="gallery-card" data-category="cute" data-design-title="Bold Monochrome & Stars Pop" data-design-desc="Desain grafis kontras tinggi hitam, putih, dan merah dengan motif bintang, garis, serta polkadot.">
-          <img src="assets/images/gallery/gallery_13.jpg" alt="Bold Monochrome & Stars Pop Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="cute" data-design-title="Bold Monochrome & Stars Pop"
+          data-design-desc="Desain grafis kontras tinggi hitam, putih, dan merah dengan motif bintang, garis, serta polkadot.">
+          <img src="assets/images/gallery/gallery_13.jpg"
+            alt="Bold Monochrome & Stars Pop Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 14 -->
-        <div class="gallery-card" data-category="cute" data-design-title="Sweet Polka & Golden Bow Charm" data-design-desc="Kombinasi warna pink dan abu-abu berhias polkadot manis serta aksen charm pita emas 3D.">
-          <img src="assets/images/gallery/gallery_14.jpg" alt="Sweet Polka & Golden Bow Charm Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="cute" data-design-title="Sweet Polka & Golden Bow Charm"
+          data-design-desc="Kombinasi warna pink dan abu-abu berhias polkadot manis serta aksen charm pita emas 3D.">
+          <img src="assets/images/gallery/gallery_14.jpg"
+            alt="Sweet Polka & Golden Bow Charm Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 15 -->
-        <div class="gallery-card" data-category="velvet" data-design-title="Velvet Cat-Eye & Safari Chic" data-design-desc="Eksplorasi kilauan magnetic cat-eye abu-abu metalik berpadu motif safari chic yang memikat.">
-          <img src="assets/images/gallery/gallery_15.jpg" alt="Velvet Cat-Eye & Safari Chic Nail Art by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="velvet" data-design-title="Velvet Cat-Eye & Safari Chic"
+          data-design-desc="Eksplorasi kilauan magnetic cat-eye abu-abu metalik berpadu motif safari chic yang memikat.">
+          <img src="assets/images/gallery/gallery_15.jpg"
+            alt="Velvet Cat-Eye & Safari Chic Nail Art by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
@@ -863,72 +946,96 @@
              VARIAN KUKU JADI (CUSTOM PRESS-ON NAILS)
              ========================================== -->
         <!-- Card 16: Press-On Trio Collection -->
-        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Trio Signature Collection" data-design-desc="Varian kuku jadi siap pakai: Ocean Wave Blue, Burgundy Hearts, dan Peach 3D Blossom dalam travel case eksklusif Aulia's Blossom Nails.">
-          <img src="assets/images/presson/presson_1.jpg" alt="Press-On Set Trio Signature Collection by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Trio Signature Collection"
+          data-design-desc="Varian kuku jadi siap pakai: Ocean Wave Blue, Burgundy Hearts, dan Peach 3D Blossom dalam travel case eksklusif Aulia's Blossom Nails.">
+          <img src="assets/images/presson/presson_1.jpg"
+            alt="Press-On Set Trio Signature Collection by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 17: Press-On Peach Blossom Shimmer -->
-        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Peach Blossom 3D Shimmer" data-design-desc="Set kuku jadi reusable dengan base peach berkilau, 3D floral petals timbul, dan mutiara anggun.">
-          <img src="assets/images/presson/presson_2.jpg" alt="Press-On Set Peach Blossom 3D Shimmer by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Peach Blossom 3D Shimmer"
+          data-design-desc="Set kuku jadi reusable dengan base peach berkilau, 3D floral petals timbul, dan mutiara anggun.">
+          <img src="assets/images/presson/presson_2.jpg"
+            alt="Press-On Set Peach Blossom 3D Shimmer by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 18: Press-On Ruby Jelly Blossom -->
-        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Ruby Jelly Blossom & French Wire" data-design-desc="Varian kuku jadi merah delima jelly transparan dengan kelopak 3D timbul dan aksen gold wire manis.">
-          <img src="assets/images/presson/presson_3.jpg" alt="Press-On Set Ruby Jelly Blossom by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="presson"
+          data-design-title="Press-On Set — Ruby Jelly Blossom & French Wire"
+          data-design-desc="Varian kuku jadi merah delima jelly transparan dengan kelopak 3D timbul dan aksen gold wire manis.">
+          <img src="assets/images/presson/presson_3.jpg" alt="Press-On Set Ruby Jelly Blossom by Aulia's Blossom Nails"
+            loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 19: Press-On Burgundy Glam & Hearts -->
-        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Burgundy Glam & Sweet Hearts" data-design-desc="Set press-on handmade warna marun mewah dipadu aksen motif hati/leopard manis dan mutiara.">
-          <img src="assets/images/presson/presson_4.jpg" alt="Press-On Set Burgundy Glam & Sweet Hearts by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="presson"
+          data-design-title="Press-On Set — Burgundy Glam & Sweet Hearts"
+          data-design-desc="Set press-on handmade warna marun mewah dipadu aksen motif hati/leopard manis dan mutiara.">
+          <img src="assets/images/presson/presson_4.jpg"
+            alt="Press-On Set Burgundy Glam & Sweet Hearts by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 20: Press-On Silver Cat-Eye Ombre -->
-        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Silver Cat-Eye Ombre & Star Dots" data-design-desc="Set kuku jadi gradasi hitam ke silver magnetic cat-eye berkilau dengan motif bintang dan polka dot aesthetic.">
-          <img src="assets/images/presson/presson_5.jpg" alt="Press-On Set Silver Cat-Eye Ombre by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="presson"
+          data-design-title="Press-On Set — Silver Cat-Eye Ombre & Star Dots"
+          data-design-desc="Set kuku jadi gradasi hitam ke silver magnetic cat-eye berkilau dengan motif bintang dan polka dot aesthetic.">
+          <img src="assets/images/presson/presson_5.jpg"
+            alt="Press-On Set Silver Cat-Eye Ombre by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 21: Press-On Pastel Joy & Yellow Stars -->
-        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Pastel Joy & Yellow Stars" data-design-desc="Set kuku jadi motif playful kuning pastel dan biru langit dengan polka dot dan bintang ceria.">
-          <img src="assets/images/presson/presson_6.jpg" alt="Press-On Set Pastel Joy & Yellow Stars by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Pastel Joy & Yellow Stars"
+          data-design-desc="Set kuku jadi motif playful kuning pastel dan biru langit dengan polka dot dan bintang ceria.">
+          <img src="assets/images/presson/presson_6.jpg"
+            alt="Press-On Set Pastel Joy & Yellow Stars by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 22: Press-On Sweet Pink French Polka -->
-        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Sweet Pink French Polka & 3D Flowers" data-design-desc="Set kuku jadi nuansa baby pink dengan french tip polkadot kuning pastel dan 3D blossom flowers.">
-          <img src="assets/images/presson/presson_7.jpg" alt="Press-On Set Sweet Pink French Polka by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="presson"
+          data-design-title="Press-On Set — Sweet Pink French Polka & 3D Flowers"
+          data-design-desc="Set kuku jadi nuansa baby pink dengan french tip polkadot kuning pastel dan 3D blossom flowers.">
+          <img src="assets/images/presson/presson_7.jpg"
+            alt="Press-On Set Sweet Pink French Polka by Aulia's Blossom Nails" loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 23: Press-On Mocha Latte Leopard -->
-        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Mocha Latte Leopard & 3D Petals" data-design-desc="Set kuku jadi nuansa cokelat nude latte yang hangat dengan 3D blossom flowers dan motif leopard cantik.">
-          <img src="assets/images/presson/presson_8.jpg" alt="Press-On Set Mocha Latte by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="presson"
+          data-design-title="Press-On Set — Mocha Latte Leopard & 3D Petals"
+          data-design-desc="Set kuku jadi nuansa cokelat nude latte yang hangat dengan 3D blossom flowers dan motif leopard cantik.">
+          <img src="assets/images/presson/presson_8.jpg" alt="Press-On Set Mocha Latte by Aulia's Blossom Nails"
+            loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
         </div>
 
         <!-- Card 24: Press-On Strawberry Blossom Card Pack -->
-        <div class="gallery-card" data-category="presson" data-design-title="Press-On Set — Strawberry Blossom Card Pack" data-design-desc="Packaging resmi kuku jadi Aulia's Blossom Nails motif strawberry jelly, bunga 3D, mutiara, dan polkadot.">
-          <img src="assets/images/presson/presson_9.jpg" alt="Press-On Set Strawberry Blossom by Aulia's Blossom Nails" loading="lazy">
+        <div class="gallery-card" data-category="presson"
+          data-design-title="Press-On Set — Strawberry Blossom Card Pack"
+          data-design-desc="Packaging resmi kuku jadi Aulia's Blossom Nails motif strawberry jelly, bunga 3D, mutiara, dan polkadot.">
+          <img src="assets/images/presson/presson_9.jpg" alt="Press-On Set Strawberry Blossom by Aulia's Blossom Nails"
+            loading="lazy">
           <div class="gallery-overlay">
             <span class="gallery-view-btn"><i class="bi bi-zoom-in"></i> Klik untuk Perbesar</span>
           </div>
@@ -952,7 +1059,8 @@
         <span class="section-tag"><i class="bi bi-tag-fill"></i> Official UMKM Price List</span>
         <h2 class="section-title">NAIL BUFFET — <span class="script-accent">CREATE YOUR OWN SET!</span></h2>
         <p class="section-desc">
-          Choose your base, mix & match your favorite designs! Nikmati kebebasan berkreasi dengan paduan base kuku dan berbagai elemen desain sesuai gaya & budget Anda.
+          Choose your base, mix & match your favorite designs! Nikmati kebebasan berkreasi dengan paduan base kuku dan
+          berbagai elemen desain sesuai gaya & budget Anda.
         </p>
       </div>
 
@@ -967,7 +1075,8 @@
           Rp40.000 – Rp200.000
         </div>
         <p class="buffet-range-desc">
-          "All designs are customizable according to your style & budget. Prices may vary depending on design complexity and materials used."
+          "All designs are customizable according to your style & budget. Prices may vary depending on design complexity
+          and materials used."
         </p>
         <div class="buffet-quotes-box">
           <span>Every set is customized to your style & budget ♡</span>
@@ -991,27 +1100,32 @@
             <i class="bi bi-brush buffet-cat-icon"></i>
           </div>
           <div class="buffet-items-table">
-            <div class="buffet-item-row" data-service-name="Pedicure / Nails Kaki Polos" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Pedicure / Nails Kaki Polos" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Pedicure / Nails Kaki Polos</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">Rp40.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Manicure / Nails Tangan Polos" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Manicure / Nails Tangan Polos" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Manicure / Nails Tangan Polos</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">Rp50.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Manicure + Overlay" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Manicure + Overlay" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Manicure + Overlay</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">Rp55.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Press-On Nails Polos" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Press-On Nails Polos" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Press-On Nails Polos</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">Rp50.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Press-On Nails + Overlay" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Press-On Nails + Overlay" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Press-On Nails + Overlay</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">Rp55.000</span>
@@ -1029,14 +1143,17 @@
             <i class="bi bi-shield-check buffet-cat-icon"></i>
           </div>
           <div class="buffet-items-table">
-            <div class="buffet-item-row" data-service-name="Overlay 10 jari" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Overlay 10 jari" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Overlay 10 jari</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp5.000–10.000</span>
             </div>
           </div>
-          <div style="margin-top: 20px; padding: 14px 16px; background: #FFF6F8; border-radius: 14px; border: 1px dashed rgba(199, 125, 145, 0.4); font-size: 0.86rem; color: #7A4250;">
-            <i class="bi bi-info-circle-fill" style="color: var(--dusty-rose);"></i> Lapisan penguat gel ekstra untuk kuku yang lebih kuat, tebal alami, dan tahan lebih lama.
+          <div
+            style="margin-top: 20px; padding: 14px 16px; background: #FFF6F8; border-radius: 14px; border: 1px dashed rgba(199, 125, 145, 0.4); font-size: 0.86rem; color: #7A4250;">
+            <i class="bi bi-info-circle-fill" style="color: var(--dusty-rose);"></i> Lapisan penguat gel ekstra untuk
+            kuku yang lebih kuat, tebal alami, dan tahan lebih lama.
           </div>
         </div>
 
@@ -1050,52 +1167,62 @@
             <i class="bi bi-stars buffet-cat-icon"></i>
           </div>
           <div class="buffet-items-table">
-            <div class="buffet-item-row" data-service-name="Basic Design - Glitter" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Basic Design - Glitter" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Glitter</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp5.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Basic Design - Sticker" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Basic Design - Sticker" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Sticker</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp5.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Basic Design - Mix 2 Colors" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Basic Design - Mix 2 Colors" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Mix 2 Colors</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp5.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Basic Design - Mix 3 Colors or More" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Basic Design - Mix 3 Colors or More" role="button"
+              tabindex="0" title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Mix 3 Colors or More</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp10.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Basic Design - Chrome / Pearl" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Basic Design - Chrome / Pearl" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Chrome / Pearl</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp10.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Basic Design - Cat Eye" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Basic Design - Cat Eye" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Cat Eye</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp10.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Basic Design - French Tip" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Basic Design - French Tip" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">French Tip</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp10.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Basic Design - Ombre" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Basic Design - Ombre" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Ombre</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp10.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Basic Design - Aura Nails" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Basic Design - Aura Nails" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Aura Nails</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp10.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Basic Design - Marble" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Basic Design - Marble" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Marble</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp10.000</span>
@@ -1113,52 +1240,62 @@
             <i class="bi bi-flower1 buffet-cat-icon"></i>
           </div>
           <div class="buffet-items-table">
-            <div class="buffet-item-row" data-service-name="Art - Simple Drawing" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Art - Simple Drawing" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Simple Drawing</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp10.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Art - Medium Drawing" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Art - Medium Drawing" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Medium Drawing</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp15.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Art - Detailed Drawing" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Art - Detailed Drawing" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Detailed Drawing</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp20.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Deco - Rhinestone / Crystal" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Deco - Rhinestone / Crystal" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Rhinestone / Crystal</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp5.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Deco - Pearl / Beads" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Deco - Pearl / Beads" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Pearl / Beads</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp5.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Deco - Small Charm" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Deco - Small Charm" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Small Charm</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp5.000–10.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Deco - Large Charm" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Deco - Large Charm" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Large Charm</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp10.000–15.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="3D Gel - Simple" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="3D Gel - Simple" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">3D Gel Simple</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp10.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="3D Gel - Medium" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="3D Gel - Medium" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">3D Gel Medium</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp15.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="3D Gel - Detailed" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="3D Gel - Detailed" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">3D Gel Detailed</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp20.000–30.000</span>
@@ -1176,22 +1313,26 @@
             <i class="bi bi-gem buffet-cat-icon"></i>
           </div>
           <div class="buffet-items-table">
-            <div class="buffet-item-row" data-service-name="Extension - Short" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Extension - Short" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Short</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp20.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Extension - Medium" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Extension - Medium" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Medium</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp25.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Extension - Long" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Extension - Long" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Long</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp30.000</span>
             </div>
-            <div class="buffet-item-row" data-service-name="Extension - Extra Long" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Extension - Extra Long" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Extra Long</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">+Rp35.000</span>
@@ -1209,7 +1350,8 @@
             <i class="bi bi-box-seam buffet-cat-icon"></i>
           </div>
           <div class="buffet-items-table">
-            <div class="buffet-item-row" data-service-name="Press-On Nails Custom Design" role="button" tabindex="0" title="Klik untuk booking via WhatsApp">
+            <div class="buffet-item-row" data-service-name="Press-On Nails Custom Design" role="button" tabindex="0"
+              title="Klik untuk booking via WhatsApp">
               <span class="buffet-item-name">Starting from — Custom Design</span>
               <span class="buffet-item-line"></span>
               <span class="buffet-item-price">Rp50.000</span>
@@ -1235,31 +1377,39 @@
           <!-- Showcase Varian Kuku Jadi (Ready-To-Wear) -->
           <div class="presson-gallery-preview">
             <div class="presson-preview-header">
-              <span class="presson-preview-title"><i class="bi bi-box2-heart-fill"></i> Varian Kuku Jadi (Siap Pakai):</span>
-              <a href="#gallery" class="presson-view-all-link" id="linkViewAllPresson">Lihat di Galeri <i class="bi bi-arrow-right"></i></a>
+              <span class="presson-preview-title"><i class="bi bi-box2-heart-fill"></i> Varian Kuku Jadi (Siap
+                Pakai):</span>
+              <a href="#gallery" class="presson-view-all-link" id="linkViewAllPresson">Lihat di Galeri <i
+                  class="bi bi-arrow-right"></i></a>
             </div>
             <div class="presson-preview-grid">
-              <div class="presson-preview-item" data-presson-index="15" title="Signature Trio Collection - Klik untuk perbesar">
+              <div class="presson-preview-item" data-presson-index="15"
+                title="Signature Trio Collection - Klik untuk perbesar">
                 <img src="assets/images/presson/presson_1.jpg" alt="Signature Trio Press-on" loading="lazy">
                 <span class="presson-preview-badge">Trio Sets</span>
               </div>
-              <div class="presson-preview-item" data-presson-index="16" title="Peach Blossom 3D Shimmer - Klik untuk perbesar">
+              <div class="presson-preview-item" data-presson-index="16"
+                title="Peach Blossom 3D Shimmer - Klik untuk perbesar">
                 <img src="assets/images/presson/presson_2.jpg" alt="Peach Blossom Press-on" loading="lazy">
                 <span class="presson-preview-badge">Peach 3D</span>
               </div>
-              <div class="presson-preview-item" data-presson-index="17" title="Ruby Jelly Blossom - Klik untuk perbesar">
+              <div class="presson-preview-item" data-presson-index="17"
+                title="Ruby Jelly Blossom - Klik untuk perbesar">
                 <img src="assets/images/presson/presson_3.jpg" alt="Ruby Jelly Press-on" loading="lazy">
                 <span class="presson-preview-badge">Ruby Jelly</span>
               </div>
-              <div class="presson-preview-item" data-presson-index="18" title="Burgundy Glam & Hearts - Klik untuk perbesar">
+              <div class="presson-preview-item" data-presson-index="18"
+                title="Burgundy Glam & Hearts - Klik untuk perbesar">
                 <img src="assets/images/presson/presson_4.jpg" alt="Burgundy Glam Press-on" loading="lazy">
                 <span class="presson-preview-badge">Wine Hearts</span>
               </div>
-              <div class="presson-preview-item" data-presson-index="19" title="Silver Cat-Eye Ombre - Klik untuk perbesar">
+              <div class="presson-preview-item" data-presson-index="19"
+                title="Silver Cat-Eye Ombre - Klik untuk perbesar">
                 <img src="assets/images/presson/presson_5.jpg" alt="Silver Cat-Eye Press-on" loading="lazy">
                 <span class="presson-preview-badge">Silver Ombre</span>
               </div>
-              <div class="presson-preview-item" data-presson-index="21" title="Sweet Pink French Polka - Klik untuk perbesar">
+              <div class="presson-preview-item" data-presson-index="21"
+                title="Sweet Pink French Polka - Klik untuk perbesar">
                 <img src="assets/images/presson/presson_7.jpg" alt="Pink French Polka Press-on" loading="lazy">
                 <span class="presson-preview-badge">Pink French</span>
               </div>
@@ -1285,7 +1435,8 @@
         <span class="section-tag"><i class="bi bi-heart-fill"></i> Stay Connected</span>
         <h2 class="section-title">FOLLOW OUR <span class="script-accent">SOCIAL MEDIA</span></h2>
         <p class="section-desc">
-          Ikuti update portofolio kuku harian kami, behind the scene pengerjaan nail art, tren kuku aesthetic terbaru, dan inspirasi desain di media sosial resmi kami.
+          Ikuti update portofolio kuku harian kami, behind the scene pengerjaan nail art, tren kuku aesthetic terbaru,
+          dan inspirasi desain di media sosial resmi kami.
         </p>
       </div>
 
@@ -1325,7 +1476,7 @@
         </a>
 
         <!-- WhatsApp -->
-        <a href="https://wa.me/081973181388?text=Halo%20Aulia's%20Blossom%20Nails!%20%E2%99%A1%20Saya%20ingin%20tanya-tanya%20seputar%20layanan%20nail%20art."
+        <a href="https://wa.me/6281973181388?text=Halo%20Aulia's%20Blossom%20Nails!%20%E2%99%A1%20Saya%20ingin%20tanya-tanya%20seputar%20layanan%20nail%20art."
           target="_blank" rel="noopener noreferrer" class="social-card reveal-fade-up delay-3">
           <div class="social-icon-box">
             <i class="fa-brands fa-whatsapp"></i>
@@ -1356,7 +1507,8 @@
         <span class="section-tag"><i class="bi bi-geo-alt-fill"></i> Studio & Contact</span>
         <h2 class="section-title">VISIT OUR <span class="script-accent">STUDIO</span></h2>
         <p class="section-desc">
-          Nikmati suasana pengerjaan kuku yang nyaman, hangat, dan personal bersama AULIA'S BLOSSOM NAILS di Denpasar, Bali.
+          Nikmati suasana pengerjaan kuku yang nyaman, hangat, dan personal bersama AULIA'S BLOSSOM NAILS di Denpasar,
+          Bali.
         </p>
       </div>
 
@@ -1367,7 +1519,8 @@
         <div class="location-info-col">
           <h3 class="location-studio-title">AULIA'S BLOSSOM NAILS</h3>
           <p class="location-studio-desc">
-            Studio kecantikan kuku dan penyedia custom press-on nails dengan sentuhan feminin, elegan, dan aesthetic. Melayani reservasi studio dan home service.
+            Studio kecantikan kuku dan penyedia custom press-on nails dengan sentuhan feminin, elegan, dan aesthetic.
+            Melayani reservasi studio dan home service.
           </p>
 
           <!-- Owner Info -->
@@ -1382,7 +1535,7 @@
           </div>
 
           <!-- Location Info -->
-         <div class="location-item">
+          <div class="location-item">
             <div class="location-item-icon">
               <i class="bi bi-pin-map-fill"></i>
             </div>
@@ -1390,10 +1543,10 @@
               <h4>Lokasi</h4>
               <p>Denpasar, Bali</p>
             </div>
-          </div> 
+          </div>
 
           <!-- opening Info -->
-         <div class="location-item">
+          <div class="location-item">
             <div class="opening-hours-icon">
               <i class="bi bi-clock-history"></i>
             </div>
@@ -1401,7 +1554,7 @@
               <h4>Opening Hours</h4>
               <p>Everyday | 10.00 AM – 09.00 PM</p>
             </div>
-          </div> 
+          </div>
 
           <!-- Studio Amenities -->
           <div class="location-amenities">
@@ -1423,12 +1576,15 @@
 
         <!-- Right: Maps Embed Frame -->
         <div class="location-map-col">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d218.27738343130753!2d115.2289139434648!3d-8.696948139265992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd2410435e39bbb%3A0x57a3cf4f29a3204a!2s863H%2B7H8%2C%20Jl.%20Dewata%20No.13%2C%20Sidakarya%2C%20Denpasar%20Selatan%2C%20Kota%20Denpasar%2C%20Bali%2080224!5e1!3m2!1sen!2sid!4v1796019352582!5m2!1sen!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d218.27738343130753!2d115.2289139434648!3d-8.696948139265992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd2410435e39bbb%3A0x57a3cf4f29a3204a!2s863H%2B7H8%2C%20Jl.%20Dewata%20No.13%2C%20Sidakarya%2C%20Denpasar%20Selatan%2C%20Kota%20Denpasar%2C%20Bali%2080224!5e1!3m2!1sen!2sid!4v1796019352582!5m2!1sen!2sid"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </div>
 
       </div>
 
-      
+
 
     </div>
   </section>
@@ -1479,8 +1635,8 @@
                 rel="noopener noreferrer" class="footer-social-link" aria-label="TikTok">
                 <i class="fa-brands fa-tiktok"></i>
               </a>
-              <a href="https://wa.me/081973181388" target="_blank" rel="noopener noreferrer"
-                class="footer-social-link" aria-label="WhatsApp">
+              <a href="https://wa.me/081973181388" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+                aria-label="WhatsApp">
                 <i class="fa-brands fa-whatsapp"></i>
               </a>
             </div>
@@ -1564,7 +1720,7 @@
     </div>
   </div>
 
-  
+
 
   <!-- Main JavaScript File -->
   <script src="assets/js/main.js"></script>
